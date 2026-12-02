@@ -1,0 +1,6 @@
+{
+  "name": "صمّم صوبتك - ZARO",
+  "description": "منصة تفاعلية لتخصيص صوبات الحطب المعدنية والحصول على عرض سعر فوري من شركة الزرو الصناعية التجارية (ZARO) - صناعة فلسطينية منذ 1980.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
